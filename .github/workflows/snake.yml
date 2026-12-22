@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
+      # Renders the owner's contribution graph as snake SVGs (light and dark) into dist/.
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
